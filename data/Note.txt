@@ -1,0 +1,21 @@
+(!) : Filter Truck data for just Z-Acceleration
+
+Training Set: 
+++++++++++++++++++
+Gravel 1-10   : Fit
+Gravel 11-end : Truck
+	- 13 & 14 : No hold
+---------------------
+Road 1-10     : Fit
+Road 11-14   : Truck
+
+=====================
+
+
+Test Set:
+++++++++++++++++++
+Gravel 1 & 2  : Fit
+Gravel 3 - 6  : Truck
+---------------------
+Road 1 & 2    : Fit
+Road 3 & 4    : Truck
