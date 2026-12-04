@@ -39,7 +39,7 @@ fig, axes = plt.subplots(2, figsize=(12,8), tight_layout=True)   # Create 2 blan
 l1 = []
 l2 = []
 for i in range(1, 11):
-    data1 = readCSV('C:/Users/Ydde7/Desktop/Merced/Sem_F26/CSE 157/Project/Code/Testing/CSE_157/data/dataset/Training/Gravel/gravel' + str(i) + '.csv')
+    data1 = readCSV('C:/Users/Ydde7/Desktop/Merced/Sem_F26/CSE 157/Project/Code/Testing/CSE_157/data/dataset/Training/gravel' + str(i) + '.csv')
     # Normalize about the mean
     data1 = data1 - np.mean(data1)
     freq = np.fft.fft(data1, n=100) # 100-point FFT provides frequency information up to 100hz
@@ -52,7 +52,7 @@ axes[0].set_xlabel("Frequency (hz)")
 axes[0].legend(l1)
 
 for i in range(1, 11):
-    data2 = readCSV('C:/Users/Ydde7/Desktop/Merced/Sem_F26/CSE 157/Project/Code/Testing/CSE_157/data/dataset/Training/Road/road' + str(i) + '.csv')
+    data2 = readCSV('C:/Users/Ydde7/Desktop/Merced/Sem_F26/CSE 157/Project/Code/Testing/CSE_157/data/dataset/Training/road' + str(i) + '.csv')
     # Normalize about the mean
     data2 = data2 - np.mean(data2)
     freq = np.fft.fft(data2, n=100) # 100-point FFT provides frequency information up to 100hz
