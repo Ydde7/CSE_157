@@ -12,3 +12,15 @@ accord_idle_off_0mph_r12.csv,accord,idle_off,0,0,12,2026-11-13 20:42:53,1500,100
 accord_gravel_5mph_r14.csv,accord,gravel,5,5,14,2026-11-13 20:45:10,1500,100.0,0,0,n,gravel first test
 accord_gravel_5mph_r16.csv,accord,gravel,5,5,16,2026-11-13 20:46:58,1500,100.0,1,0,n,hopefullt this works I need to tap 3 times
 accord_idle_off_0mph_r18.csv,accord,idle_off,0,0,18,2026-11-13 20:48:21,1500,100.0,0,0,n,knock test
+accord2_idle_off_0mph_r1.csv,accord2,idle_off,0,0,1,2026-12-04 19:56:17,1500,100.0,0,0,n,"engine off, nobody moving"
+accord2_idle_on_0mph_r2.csv,accord2,idle_on,0,0,2,2026-12-04 19:58:04,1500,100.0,0,0,n,"engine on, EV mode showing"
+accord2_idle_off_0mph_r3.csv,accord2,idle_off,0,0,3,2026-12-04 19:59:02,1500,100.0,1,0,n,knock test: i am stomping on the driver side ground
+accord2_idle_off_0mph_r4.csv,accord2,idle_off,0,0,4,2026-12-04 20:08:06,1500,100.0,1,0,n,knock test #2
+accord2_asphalt_10mph_r5.csv,accord2,asphalt,10,10,5,2026-12-04 20:15:03,1500,100.0,0,0,n,
+accord2_gravel_10mph_r6.csv,accord2,gravel,10,10,6,2026-12-04 20:17:28,1500,100.0,1,0,n,
+accord2_asphalt_10mph_r7.csv,accord2,asphalt,10,10,7,2026-12-04 20:20:56,1500,100.0,1,0,n,"DISCARD: board came loose, moved 12 deg (in discard/)"
+accord2_gravel_10mph_r8.csv,accord2,gravel,10,10,8,2026-12-04 20:22:24,1500,100.0,1,0,n,"DISCARD: board came loose, moved 29 deg (in discard/)"
+accord2_asphalt_15mph_r9.csv,accord2,asphalt,15,15,9,2026-12-04 20:28:00,1500,100.0,1,0,n,
+accord2_gravel_15mph_r10.csv,accord2,gravel,15,15,10,2026-12-04 20:29:16,1500,100.0,1,0,n,
+accord2_idle_off_0mph_r11.csv,accord2,idle_off,0,0,11,2026-12-04 20:34:38,1500,100.0,0,0,n,"DISCARD: board/cable disturbed, moved 9 deg, peaks to 265 mg (in discard/)"
+accord2_idle_off_0mph_r12.csv,accord2,idle_off,0,0,12,2026-12-04 20:36:22,1500,100.0,1,0,n,"retry baseline; quiet only for first ~2 s (3-4 mg), jolts of 100-460 mg at 9-13 s; mount angle matches r10"
