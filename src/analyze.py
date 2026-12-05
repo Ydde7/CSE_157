@@ -172,7 +172,7 @@ while (True):
     path = path + input() + ".csv"
     print(path)
 
-    sample(dest=path, total_samples=3000)
+    sample(dest=path, total_samples=1500)
 
     print("Record another file? ")
     # 0 = stop | 1 = cont
