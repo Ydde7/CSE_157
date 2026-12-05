@@ -1,0 +1,14 @@
+file,car,surface,target_mph,gps_mph,run,start_time,samples,measured_hz,bad_lines,gaps,video,notes
+accord_idle_on_0mph_r1.csv,accord,idle_on,0,0,1,2026-11-13 19:33:58,500,100.0,0,0,n,"test, engine off"
+accord_idle_off_0mph_r1.csv,accord,idle_off,0,0,1,2026-11-13 20:09:08,1500,100.0,0,0,n,engine/car off
+accord_idle_off_0mph_r1_2.csv,accord,idle_off,0,0,1,2026-11-13 20:12:42,1500,100.0,1,0,n,engine off car off
+accord_idle_off_0mph_r2.csv,accord,idle_off,0,0,2,2026-11-13 20:15:54,1500,100.0,0,0,n,held by phone
+accord_idle_on_0mph_r3.csv,accord,idle_on,0,0,3,2026-11-13 20:21:44,1500,100.0,1,0,n,"car on, engine on"
+accord_asphalt_5mph_r4.csv,accord,asphalt,5,5,4,2026-11-13 20:27:56,1500,100.0,1,0,n,driving at 5mph on the ashphalt
+accord_asphalt_5mph_r6.csv,accord,asphalt,5,5,6,2026-11-13 20:35:07,1500,100.0,1,0,n,checking again to see if it works
+accord_asphalt_5mph_r8.csv,accord,asphalt,5,5,8,2026-11-13 20:37:31,1500,100.0,1,0,n,hopefully board stops sliding
+accord_asphalt_5mph_r10.csv,accord,asphalt,5,5,10,2026-11-13 20:41:27,1500,100.0,1,0,n,
+accord_idle_off_0mph_r12.csv,accord,idle_off,0,0,12,2026-11-13 20:42:53,1500,100.0,1,0,n,
+accord_gravel_5mph_r14.csv,accord,gravel,5,5,14,2026-11-13 20:45:10,1500,100.0,0,0,n,gravel first test
+accord_gravel_5mph_r16.csv,accord,gravel,5,5,16,2026-11-13 20:46:58,1500,100.0,1,0,n,hopefullt this works I need to tap 3 times
+accord_idle_off_0mph_r18.csv,accord,idle_off,0,0,18,2026-11-13 20:48:21,1500,100.0,0,0,n,knock test
